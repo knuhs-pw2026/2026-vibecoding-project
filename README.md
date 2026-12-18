@@ -1,5 +1,6 @@
 # 바이브코딩 개인별 프로젝트 Landing Page
 
+- [26-20806김민수](https://algolab.devayaan.me)
 - [26-20412박유성](20412/index.html)
 - [26-10113송승원](10113/index.html)
 - [26-10118이호윤](10118/index.html)
